@@ -1,0 +1,6 @@
+Welcome to the php-simple-docmarkdowngen wiki!
+
+* web Page: https://venenux.github.io/php-simple-docmarkdowngen/
+* Download: https://gitlab.com/venenux/php-simple-docmarkdowngen
+
+**YEAH!: hosted at gitlab baby!** so go to that site and create gitlab account to contribute! and NO i dont want to write here in this wiki, see gitlab ...
